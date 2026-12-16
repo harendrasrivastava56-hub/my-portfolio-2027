@@ -105,14 +105,11 @@ body {
     width: 260px;
     height: 260px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #6366f1, #a78bfa);
     border: 5px solid #818cf8;
     box-shadow: 0 0 35px #6366f1;
-    display: flex;
-    justify-content: center;
+    object-fit:cover;
+    display:block
     align-items: center;
-    font-size: 100px;
-    font-weight: bold;
 }
 
 /* COMMON SECTION */
